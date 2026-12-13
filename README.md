@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 # Automatic Number Plate Recognition (ANPR) System
 
 ## 📌 Project Overview
