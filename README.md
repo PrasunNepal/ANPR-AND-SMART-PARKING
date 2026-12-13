@@ -1,3 +1,5 @@
+<<<<<<< HEAD
+
 # Automatic Number Plate Recognition (ANPR) System
 
 ## 📌 Project Overview
@@ -11,10 +13,10 @@ It detects vehicles, extracts number plates, and recognizes characters from the 
 
 The trained YOLOv8 models are hosted on Hugging Face:
 
-* Plate Detection Model:
+- Plate Detection Model:
   https://huggingface.co/workwithPujan/detect_plate.pt
 
-* Character Recognition Model:
+- Character Recognition Model:
   https://huggingface.co/workwithPujan/detect_plate.pt
 
 ---
@@ -37,17 +39,18 @@ text_model = YOLO(hf_hub_download(repo_id, "robo_best.pt"))
 
 ## ⚙️ Requirements
 
-* Python 3.8+
-* ultralytics
-* huggingface_hub
-* opencv-python
-* reportlab
-Install dependencies:
+- Python 3.8+
+- ultralytics
+- huggingface_hub
+- opencv-python
+- reportlab
+  Install dependencies:
 
 ```bash
 pip install ultralytics huggingface_hub opencv-python reportlab
 ```
-``` else
+
+```else
 pip install -r requirements.txt
 ```
 
@@ -77,5 +80,9 @@ They are hosted on Hugging Face and downloaded automatically during runtime.
 ---
 
 ## 👨‍💻 Author
+Prasun Nepal
+=======
+# ANPR-AND-SMART-PARKING
+ALL The steps I went through while developing this project
 
-Pujan Baniya
+```
